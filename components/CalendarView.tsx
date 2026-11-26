@@ -56,39 +56,41 @@ export function CalendarView({ initialYear, initialMonth }: Props) {
 
   return (
     <>
-      {/* Hero - full width */}
-      <section className="bg-indigo-950 text-white py-5">
+      {/* Hero - 背景の帯も本文の幅に収める（2026-11-27） */}
+      <section className="pt-6">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-xl md:text-2xl font-bold text-center">
-            {year + '年' + month + '月の吉日カレンダー'}
-          </h1>
-          <p className="text-sm text-indigo-200 text-center mt-1">
-            {'六曜・吉日・ボイドタイムを一目で確認'}
-          </p>
-          <div className="flex items-center gap-3 justify-center mt-4">
-            <select
-              name="year"
-              aria-label="年"
-              value={year}
-              onChange={e => { setYear(Number(e.target.value)) }}
-              className="px-3 py-2.5 border border-gray-300 rounded-lg bg-white text-gray-900 font-medium focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 cursor-pointer"
-            >
-              {/* 表示中の年が選択肢の範囲の外（URL で直接開いたとき）でも、選択肢に出す */}
-              {Array.from(new Set([...Array.from({length: 4}, (_, i) => new Date().getFullYear() - 1 + i), year])).sort((a, b) => a - b).map(y => (
-                <option key={y} value={y}>{y + '\u5e74'}</option>
-              ))}
-            </select>
-            <select
-              name="month"
-              aria-label="月"
-              value={month}
-              onChange={e => { setMonth(Number(e.target.value)) }}
-              className="px-3 py-2.5 border border-gray-300 rounded-lg bg-white text-gray-900 font-medium focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 cursor-pointer"
-            >
-              {[1,2,3,4,5,6,7,8,9,10,11,12].map(m => (
-                <option key={m} value={m}>{m + '\u6708'}</option>
-              ))}
-            </select>
+          <div className="bg-indigo-950 text-white rounded-2xl px-6 py-5">
+            <h1 className="text-xl md:text-2xl font-bold text-center">
+              {year + '年' + month + '月の吉日カレンダー'}
+            </h1>
+            <p className="text-sm text-indigo-200 text-center mt-1">
+              {'六曜・吉日・ボイドタイムを一目で確認'}
+            </p>
+            <div className="flex items-center gap-3 justify-center mt-4">
+              <select
+                name="year"
+                aria-label="年"
+                value={year}
+                onChange={e => { setYear(Number(e.target.value)) }}
+                className="px-3 py-2.5 border border-gray-300 rounded-lg bg-white text-gray-900 font-medium focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 cursor-pointer"
+              >
+                {/* 表示中の年が選択肢の範囲の外（URL で直接開いたとき）でも、選択肢に出す */}
+                {Array.from(new Set([...Array.from({length: 4}, (_, i) => new Date().getFullYear() - 1 + i), year])).sort((a, b) => a - b).map(y => (
+                  <option key={y} value={y}>{y + '\u5e74'}</option>
+                ))}
+              </select>
+              <select
+                name="month"
+                aria-label="月"
+                value={month}
+                onChange={e => { setMonth(Number(e.target.value)) }}
+                className="px-3 py-2.5 border border-gray-300 rounded-lg bg-white text-gray-900 font-medium focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 cursor-pointer"
+              >
+                {[1,2,3,4,5,6,7,8,9,10,11,12].map(m => (
+                  <option key={m} value={m}>{m + '\u6708'}</option>
+                ))}
+              </select>
+            </div>
           </div>
         </div>
       </section>

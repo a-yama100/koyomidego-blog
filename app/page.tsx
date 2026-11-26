@@ -26,9 +26,10 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-indigo-950 text-white py-8 pb-10">
+      <section className="pt-6">
         <Container>
-          <div className="text-center">
+          {/* 背景の帯も本文の幅に収める（2026-11-27） */}
+          <div className="text-center bg-indigo-950 text-white rounded-2xl px-4 sm:px-8 py-8 pb-10">
             <h1 className="text-3xl md:text-4xl font-bold mb-3">
               {'暦でゴー！'}
             </h1>
