@@ -2,18 +2,21 @@ import { Metadata } from 'next'
 
 export const dynamic = 'force-dynamic'
 
+// 2026-11-26: 日本語のサイトなのに、トップだけ英語の title・description になっていたので日本語にした
 export const metadata: Metadata = {
-  title: 'Koyomi de Go! - Lucky Days & Void of Course Moon Calendar',
-  description: 'Find the best lucky days based on Japanese traditional calendar. Check Rokuyo, Ichiryu Manbai-bi, Tensha-bi, Tora no Hi, void of course moon times for business, finance, moving, and marriage.',
+  title: { absolute: '暦でゴー！ - 吉日・ボイドタイムカレンダー' },
+  description: '六曜・一粒万倍日・天赦日・寅の日・巳の日・ボイドタイムなど、縁起のいい日をカレンダーで確認できます。起業・引越し・口座開設などに向く日がわかります。',
+  alternates: { canonical: '/' },
   openGraph: {
-    title: 'Koyomi de Go! - Lucky Days Calendar',
-    description: 'Japanese traditional calendar tool for finding auspicious dates.',
+    title: '暦でゴー！ - 吉日・ボイドタイムカレンダー',
+    description: '六曜・吉日・ボイドタイムをカレンダーで確認できる無料ツールです。',
     url: 'https://koyomi.phaiworks.com',
     type: 'website',
   },
 }
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { Container } from '@/components/Container'
 import { YearMonthPicker } from '@/components/YearMonthPicker'
 import { MiniCalendar } from '@/components/MiniCalendar'
@@ -29,10 +32,19 @@ export default function Home() {
             <h1 className="text-3xl md:text-4xl font-bold mb-3">
               {'暦でゴー！'}
             </h1>
+            <Image
+              src="/media/hero.webp"
+              alt="三日月と鳥居の夜空の下、吉日に印を付けたカレンダーと梅の花・お茶・引越しの箱を置いた机のイラスト"
+              width={1600}
+              height={679}
+              priority
+              sizes="(min-width: 1152px) 1104px, 100vw"
+              className="w-full h-auto rounded-xl mb-5"
+            />
             <p className="text-base text-indigo-200 mb-6 max-w-2xl mx-auto">
               {'吉日・ボイドタイム・六曜をカレンダーで確認。'}
               <br />
-              {'起業・引越・口座開設に最適な日を見つけましょう。'}
+              {'起業・引越し・口座開設などに向く日を見つけましょう。'}
             </p>
             {/* Year/Month Picker */}
             <YearMonthPicker />

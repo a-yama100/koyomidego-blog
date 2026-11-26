@@ -14,7 +14,7 @@ const items = [
 export default function TermsPage() {
   return (
     <>
-      <PageHero title={'利用規約'} />
+      <PageHero title={'利用規約'} size="md" />
       <Container size="md" className="py-12">
         <div className="space-y-6">
           {items.map((item, i) => (

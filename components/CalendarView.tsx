@@ -73,7 +73,8 @@ export function CalendarView({ initialYear, initialMonth }: Props) {
               onChange={e => { setYear(Number(e.target.value)) }}
               className="px-3 py-2.5 border border-gray-300 rounded-lg bg-white text-gray-900 font-medium focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 cursor-pointer"
             >
-              {Array.from({length: 4}, (_, i) => new Date().getFullYear() - 1 + i).map(y => (
+              {/* 表示中の年が選択肢の範囲の外（URL で直接開いたとき）でも、選択肢に出す */}
+              {Array.from(new Set([...Array.from({length: 4}, (_, i) => new Date().getFullYear() - 1 + i), year])).sort((a, b) => a - b).map(y => (
                 <option key={y} value={y}>{y + '\u5e74'}</option>
               ))}
             </select>

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Container } from './Container'
 import { CurrentMonthLink } from './CurrentMonthLink'
+import { SiteLogo } from './SiteLogo'
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
@@ -10,7 +11,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <Link href="/" className="flex items-center gap-2 mb-4 hover:opacity-80 transition-opacity">
-              <span className="text-2xl">*</span>
+              <SiteLogo />
               <span className="text-lg font-bold text-white">{"暦でゴー！"}</span>
             </Link>
             <p className="text-indigo-300 text-sm">
