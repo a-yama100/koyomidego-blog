@@ -42,7 +42,7 @@ export default function Home() {
               sizes="(min-width: 1152px) 1104px, 100vw"
               className="w-full h-auto rounded-xl mb-5"
             />
-            <p className="text-base text-indigo-200 mb-6 max-w-2xl mx-auto">
+            <p className="text-base text-indigo-200 mb-6">
               {'吉日・六曜・ボイドタイムをカレンダーで確認できます。'}
               <br />
               {'起業や引越し、口座開設などに向く日を探してみてください。'}
