@@ -7,12 +7,12 @@ import { Legend } from './Legend'
 import type { KoyomiEvent, KoyomiScore, KoyomiVoidTime } from '@/lib/koyomiTypes'
 
 const CATEGORY_DESCRIPTIONS: Record<string, string> = {
-  'overall': '総合的に運気の良い日。何をするにも良い日です。',
-  'business': '起業・開業・仕事始め・契約・商談に最適な日。',
-  'finance': '口座開設・財布購入・投資開始・宝くじ購入に良い日。',
-  'moving': '引越し・新居入り・不動産契約に最適な日。',
-  'marriage': '結婚・入籍・結納・告白・プロポーズに最適な日。',
-  'travel': '旅行・旅立ち・転居に良い日。',
+  'overall': '全体の運気がよく、何を始めるにも向いている日です。',
+  'business': '起業や開業、仕事始め、契約や商談に向いている日です。',
+  'finance': '口座の開設や財布の購入、投資の開始、宝くじの購入に向いている日です。',
+  'moving': '引越しや新居への入居、不動産の契約に向いている日です。',
+  'marriage': '結婚や入籍、結納、告白やプロポーズに向いている日です。',
+  'travel': '旅行や旅立ち、転居に向いている日です。',
 }
 
 export function BestDaysView() {

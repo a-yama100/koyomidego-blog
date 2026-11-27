@@ -8,7 +8,7 @@ export async function generateMetadata({ params }: Props) {
   const { year, month } = await params
   return {
     title: year + '年' + month + '月の吉日カレンダー',
-    description: year + '年' + month + '月の吉日・ボイドタイムをカレンダーで確認',
+    description: year + '年' + month + '月の吉日とボイドタイムをカレンダーで確認できます。',
   }
 }
 

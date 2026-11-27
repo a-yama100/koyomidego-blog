@@ -233,7 +233,7 @@ export function MiniCalendar() {
 
       {/* Mini legend */}
       <div className="flex flex-wrap gap-2 justify-center mt-4 text-[10px] text-gray-500">
-        <span>{'🥇🥈🥉 = 総合TOP3'}</span>
+        <span>{'🥇🥈🥉 = 総合の上位3日'}</span>
         <span>{'V = ボイドタイム'}</span>
         <span className="px-1 rounded bg-amber-100 text-amber-700">万</span>
         <span className="px-1 rounded bg-yellow-100 text-yellow-700">天</span>

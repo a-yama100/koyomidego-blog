@@ -119,8 +119,8 @@ export function MonthlyBestDays({ year, month, events, scores, voidTimes }: Prop
       </section>
 
       <section>
-        <h2 className="text-xl font-bold text-gray-900">{'行動別おすすめ日'}</h2>
-        <p className="text-xs text-gray-500 mt-1 mb-4">{'点数は行動ごとに計算しています。たとえば大安は引越し・結婚で高く評価するため、同じ日でも行動によって点数が異なります。'}</p>
+        <h2 className="text-xl font-bold text-gray-900">{'目的別のおすすめ日'}</h2>
+        <p className="text-xs text-gray-500 mt-1 mb-4">{'点数は目的ごとに計算しています。たとえば大安は引越しや結婚で高く評価するため、同じ日でも目的によって点数が変わります。'}</p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {categories.map(cat => {
             const items = bestDaysByCategory[cat]

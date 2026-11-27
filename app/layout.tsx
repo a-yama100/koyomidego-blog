@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     default: '暦でゴー！ - 吉日・ボイドタイムカレンダー',
     template: '%s | 暦でゴー！'
   },
-  description: '六曜・一粒万倍日・天赦日・寅の日・巳の日・ボイドタイムなど、縁起のいい日をカレンダーで確認。起業・引越・口座開設に最適な日がわかります。',
+  description: '六曜・一粒万倍日・天赦日・寅の日・巳の日・ボイドタイムなど、縁起のいい日をカレンダーで確認できます。起業や引越し、口座開設に向く日もわかります。',
   keywords: ['六曜', '一粒万倍日', '天赦日', '寅の日', '巳の日', 'ボイドタイム', '吉日カレンダー', '縁起のいい日', '開運日', '大安', '友引'],
   openGraph: {
     type: 'website',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     url: 'https://koyomi.phaiworks.com',
     siteName: '暦でゴー！',
     title: '暦でゴー！ - 吉日・ボイドタイムカレンダー',
-    description: '六曜・一粒万倍日・天赦日・寅の日・巳の日・ボイドタイムなど、縁起のいい日をカレンダーで確認。',
+    description: '六曜・一粒万倍日・天赦日・寅の日・巳の日・ボイドタイムなど、縁起のいい日をカレンダーで確認できます。',
   },
   icons: {
     icon: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: '暦でゴー！ - 吉日・ボイドタイムカレンダー',
-    description: '六曜・一粒万倍日・天赦日・寅の日・ボイドタイムなど、縁起のいい日をカレンダーで確認。',
+    description: '六曜・一粒万倍日・天赦日・寅の日・ボイドタイムなど、縁起のいい日をカレンダーで確認できます。',
   },
 }
 

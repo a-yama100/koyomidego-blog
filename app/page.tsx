@@ -5,7 +5,7 @@ export const dynamic = 'force-dynamic'
 // 2026-11-26: 日本語のサイトなのに、トップだけ英語の title・description になっていたので日本語にした
 export const metadata: Metadata = {
   title: { absolute: '暦でゴー！ - 吉日・ボイドタイムカレンダー' },
-  description: '六曜・一粒万倍日・天赦日・寅の日・巳の日・ボイドタイムなど、縁起のいい日をカレンダーで確認できます。起業・引越し・口座開設などに向く日がわかります。',
+  description: '六曜・一粒万倍日・天赦日・寅の日・巳の日・ボイドタイムなど、縁起のいい日をカレンダーで確認できます。起業や引越し、口座開設などに向く日もわかります。',
   alternates: { canonical: '/' },
   openGraph: {
     title: '暦でゴー！ - 吉日・ボイドタイムカレンダー',
@@ -43,9 +43,9 @@ export default function Home() {
               className="w-full h-auto rounded-xl mb-5"
             />
             <p className="text-base text-indigo-200 mb-6 max-w-2xl mx-auto">
-              {'吉日・ボイドタイム・六曜をカレンダーで確認。'}
+              {'吉日・六曜・ボイドタイムをカレンダーで確認できます。'}
               <br />
-              {'起業・引越し・口座開設などに向く日を見つけましょう。'}
+              {'起業や引越し、口座開設などに向く日を探してみてください。'}
             </p>
             {/* Year/Month Picker */}
             <YearMonthPicker />
@@ -95,14 +95,14 @@ export default function Home() {
               <div className="text-4xl mb-4">🌙</div>
               <h3 className="text-lg font-bold mb-2 group-hover:text-purple-700">{'ボイドタイム表示'}</h3>
               <p className="text-gray-600 text-sm">
-                {'月のボイドタイム（空白の時間）を表示。新しいことを始めるのに適さない時間帯がわかります。'}
+                {'月のボイドタイム（空白の時間）を表示します。新しいことを始めるのに向かない時間帯がわかります。'}
               </p>
             </Link>
             <Link href="/best-days" className="text-center p-6 bg-amber-50 rounded-xl hover:bg-amber-100 hover:shadow-md transition-all group">
               <div className="text-4xl mb-4">🏆</div>
-              <h3 className="text-lg font-bold mb-2 group-hover:text-amber-700">{'行動別おすすめ日'}</h3>
+              <h3 className="text-lg font-bold mb-2 group-hover:text-amber-700">{'目的別のおすすめ日'}</h3>
               <p className="text-gray-600 text-sm">
-                {'起業・引越・口座開設・結婚など、行動別に最適な日をランキングで提案します。'}
+                {'起業や引越し、口座開設、結婚など、目的ごとに向いている日をランキングで紹介します。'}
               </p>
             </Link>
           </div>
